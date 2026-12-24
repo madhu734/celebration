@@ -1,0 +1,11 @@
+**
+!Dockerfile
+!requirements.txt
+!OFL.txt
+!VERSION
+!public/
+!public/index.html
+!app.py
+!password.py
+!storage.py
+!server.py

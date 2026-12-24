@@ -1,0 +1,15 @@
+*
+!/.gitignore
+!/.dockerignore
+!/Dockerfile
+!/requirements.txt
+!/README.md
+!/OFL.txt
+!/VERSION
+!/public/
+!/public/index.html
+!/app.py
+!/password.py
+!/storage.py
+!/server.py
+!/test_release.py
